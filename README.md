@@ -1,6 +1,6 @@
 # Ankita Saxena — Portfolio (Flutter)
 
-A Flutter rebuild of [ankita-portfolio-sigma.vercel.app](https://ankita-portfolio-sigma.vercel.app/),
+A Flutter Portfolio,
 written from scratch against the original's markup and stylesheet — no WebView,
 no HTML-to-Flutter conversion. Every colour, size, easing curve and animation is
 transcribed from the source CSS/JS into idiomatic Flutter widgets.

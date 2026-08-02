@@ -1,0 +1,58 @@
+name: ankita_portfolio
+description: "Portfolio of Ankita Saxena — Flutter engineer building AI-powered mobile experiences."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Renders the site's original inline SVG icon set 1:1.
+  flutter_svg: ^2.0.17
+  # Fires the scroll-reveal animations that replace IntersectionObserver.
+  visibility_detector: ^0.4.0+2
+  # Opens mailto:, store links and the résumé on non-web platforms.
+  url_launcher: ^6.3.1
+  # Persists the light/dark choice the way localStorage did on the web build.
+  shared_preferences: ^2.3.3
+  # Writes the bundled résumé to disk before opening it on non-web platforms.
+  path_provider: ^2.1.5
+  # Triggers a real browser download for the résumé on web.
+  web: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/documents/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Inter-ExtraBold.ttf
+          weight: 800
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/JetBrainsMono-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/JetBrainsMono-SemiBold.ttf
+          weight: 600
