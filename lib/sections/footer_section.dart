@@ -24,6 +24,11 @@ class FooterSection extends StatelessWidget {
       style:
           AppTextStyles.footerTextSmall.copyWith(color: palette.textSecondary),
     );
+    final builtWith = Text(
+      PortfolioData.footerBuiltWith,
+      style:
+          AppTextStyles.footerTextSmall.copyWith(color: palette.textSecondary),
+    );
 
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 40),
@@ -34,11 +39,17 @@ class FooterSection extends StatelessWidget {
         child: stacked
             ? Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
-                children: [copyright, const SizedBox(height: 16), tagline],
+                children: [
+                  copyright,
+                  const SizedBox(height: 16),
+                  tagline,
+                  const SizedBox(height: 8),
+                  builtWith,
+                ],
               )
             : Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [copyright, tagline],
+                children: [copyright, builtWith, tagline],
               ),
       ),
     );

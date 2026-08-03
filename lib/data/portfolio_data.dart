@@ -838,4 +838,5 @@ abstract final class PortfolioData {
       'product work meet.';
   static const String footerCopyright = '© 2026 Ankita Saxena';
   static const String footerTagline = 'Flutter Engineer · Noida, India';
+  static const String footerBuiltWith = 'Built with Flutter 💙';
 }
